@@ -1,0 +1,82 @@
+/* Shadcn UI Inspired Design System (Sharp Edges / No Rounded Cards) */
+:root {
+  font-family: ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  line-height: 1.5;
+  font-weight: 400;
+  color-scheme: light dark;
+}
+
+/* Light Theme (Shadcn Slate / Zinc Light Palette) */
+:root, [data-theme="light"] {
+  --bg-primary: #ffffff;
+  --bg-navbar: #ffffff;
+  --bg-card: #ffffff;
+  --bg-secondary: #f4f4f5;
+  --text-primary: #09090b;
+  --text-secondary: #71717a;
+  --text-muted: #a1a1aa;
+  --border-color: #e4e4e7;
+  --input-border: #e4e4e7;
+  --accent-color: #18181b;       /* Primary Shadcn Dark Button */
+  --accent-hover: #27272a;
+  --accent-text: #fafafa;
+  --badge-bg: #f4f4f5;
+  --badge-text: #18181b;
+  --danger-color: #ef4444;
+  --danger-hover: #dc2626;
+  --card-shadow: 0 1px 3px 0 rgba(0, 0, 0, 0.05);
+  --modal-overlay: rgba(0, 0, 0, 0.6);
+  --ring-color: #09090b;
+  --radius: 0px;                  /* Explicitly sharp corners */
+}
+
+/* Dark Theme (Shadcn Zinc Dark Palette) */
+[data-theme="dark"] {
+  --bg-primary: #09090b;
+  --bg-navbar: #09090b;
+  --bg-card: #18181b;
+  --bg-secondary: #27272a;
+  --text-primary: #fafafa;
+  --text-secondary: #a1a1aa;
+  --text-muted: #71717a;
+  --border-color: #27272a;
+  --input-border: #27272a;
+  --accent-color: #fafafa;       /* Primary Shadcn Light Button in Dark Mode */
+  --accent-hover: #e4e4e7;
+  --accent-text: #18181b;
+  --badge-bg: #27272a;
+  --badge-text: #fafafa;
+  --danger-color: #f87171;
+  --danger-hover: #ef4444;
+  --card-shadow: 0 1px 3px 0 rgba(0, 0, 0, 0.3);
+  --modal-overlay: rgba(0, 0, 0, 0.8);
+  --ring-color: #fafafa;
+  --radius: 0px;                  /* Explicitly sharp corners */
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background-color: var(--bg-primary);
+  color: var(--text-primary);
+  min-height: 100vh;
+  transition: background-color 0.2s ease, color 0.2s ease;
+  -webkit-font-smoothing: antialiased;
+}
+
+button {
+  font-family: inherit;
+  cursor: pointer;
+  border: none;
+  background: none;
+  border-radius: var(--radius);
+}
+
+input {
+  font-family: inherit;
+  border-radius: var(--radius);
+}
