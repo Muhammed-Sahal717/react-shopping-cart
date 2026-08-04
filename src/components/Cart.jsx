@@ -63,7 +63,7 @@ export function Cart({ isCartOpen, setIsCartOpen, cartItems, dispatch }) {
                   />
                   <div className="cart-item-details">
                     <h4 className="cart-item-name">{item.name}</h4>
-                    <p className="cart-item-price">${item.price.toFixed(2)}</p>
+                    <p className="cart-item-price">₹{item.price.toLocaleString("en-IN")}</p>
 
                     <div className="cart-item-controls">
                       {/* Quantity Modifier */}
@@ -97,7 +97,7 @@ export function Cart({ isCartOpen, setIsCartOpen, cartItems, dispatch }) {
 
                       {/* Item Subtotal */}
                       <span className="cart-item-subtotal">
-                        ${(item.price * item.quantity).toFixed(2)}
+                        ₹{(item.price * item.quantity).toLocaleString("en-IN")}
                       </span>
 
                       {/* Remove Button */}
@@ -132,7 +132,7 @@ export function Cart({ isCartOpen, setIsCartOpen, cartItems, dispatch }) {
             <div className="cart-summary-row total-row">
               <span>Total Price:</span>
               <strong className="cart-total-price">
-                ${totalPrice.toFixed(2)}
+                ₹{totalPrice.toLocaleString("en-IN")}
               </strong>
             </div>
 

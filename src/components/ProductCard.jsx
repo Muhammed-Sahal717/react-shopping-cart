@@ -23,7 +23,7 @@ export function ProductCard({ product, dispatch }) {
         <p className="product-description">{product.description}</p>
 
         <div className="product-footer">
-          <span className="product-price">${product.price.toFixed(2)}</span>
+          <span className="product-price">₹{product.price.toLocaleString("en-IN")}</span>
           <button onClick={handleAddToCart} className="add-to-cart-btn">
             Add to Cart
           </button>

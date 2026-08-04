@@ -6,52 +6,52 @@
   color-scheme: light dark;
 }
 
-/* Light Theme (Shadcn Slate / Zinc Light Palette) */
+/* Light Theme (Editorial Velvet & Mulberry Palette) */
 :root, [data-theme="light"] {
-  --bg-primary: #ffffff;
+  --bg-primary: #faf8f9;        /* Soft warm porcelain with a subtle violet undertone */
   --bg-navbar: #ffffff;
   --bg-card: #ffffff;
-  --bg-secondary: #f4f4f5;
-  --text-primary: #09090b;
-  --text-secondary: #71717a;
-  --text-muted: #a1a1aa;
-  --border-color: #e4e4e7;
-  --input-border: #e4e4e7;
-  --accent-color: #18181b;       /* Primary Shadcn Dark Button */
-  --accent-hover: #27272a;
-  --accent-text: #fafafa;
-  --badge-bg: #f4f4f5;
-  --badge-text: #18181b;
-  --danger-color: #ef4444;
-  --danger-hover: #dc2626;
-  --card-shadow: 0 1px 3px 0 rgba(0, 0, 0, 0.05);
-  --modal-overlay: rgba(0, 0, 0, 0.6);
-  --ring-color: #09090b;
-  --radius: 0px;                  /* Explicitly sharp corners */
+  --bg-secondary: #f2ecee;      /* Subtle muted lavender-tinted background */
+  --text-primary: #2a1e24;      /* Deep obsidian-plum for high contrast */
+  --text-secondary: #6e5d67;    /* Muted dusty mauve */
+  --text-muted: #9d8a95;      /* Faded plum gray */
+  --border-color: #e8dfed;      /* Soft lavender border */
+  --input-border: #e6dcde;
+  --accent-color: #58244c;     /* Rich deep plum accent */
+  --accent-hover: #431a39;
+  --accent-text: #fdfbfd;
+  --badge-bg: #f2ecee;
+  --badge-text: #58244c;
+  --danger-color: #8c2b38;     /* Muted garnet red (avoiding bright neon red) */
+  --danger-hover: #6e202b;
+  --card-shadow: 0 4px 12px -2px rgba(42, 30, 36, 0.05);
+  --modal-overlay: rgba(28, 18, 23, 0.65);
+  --ring-color: #58244c;
+  --radius: 8px;                /* Modern subtle rounded edges */
 }
 
-/* Dark Theme (Shadcn Zinc Dark Palette) */
+/* Dark Theme (Midnight Blackberry & Orchid Dust Palette) */
 [data-theme="dark"] {
-  --bg-primary: #09090b;
-  --bg-navbar: #09090b;
-  --bg-card: #18181b;
-  --bg-secondary: #27272a;
-  --text-primary: #fafafa;
-  --text-secondary: #a1a1aa;
-  --text-muted: #71717a;
-  --border-color: #27272a;
-  --input-border: #27272a;
-  --accent-color: #fafafa;       /* Primary Shadcn Light Button in Dark Mode */
-  --accent-hover: #e4e4e7;
-  --accent-text: #18181b;
-  --badge-bg: #27272a;
-  --badge-text: #fafafa;
-  --danger-color: #f87171;
-  --danger-hover: #ef4444;
-  --card-shadow: 0 1px 3px 0 rgba(0, 0, 0, 0.3);
-  --modal-overlay: rgba(0, 0, 0, 0.8);
-  --ring-color: #fafafa;
-  --radius: 0px;                  /* Explicitly sharp corners */
+  --bg-primary: #120d10;        /* Deep obsidian-blackberry */
+  --bg-navbar: #120d10;
+  --bg-card: #1a1318;          /* Rich dark velvet card background */
+  --bg-secondary: #261c23;      /* Dark mauve container tone */
+  --text-primary: #f6eff4;      /* Off-white with a soft lavender hint */
+  --text-secondary: #b3a1ac;    /* Muted dusty orchid */
+  --text-muted: #796673;       /* Subdued grayed plum */
+  --border-color: #2e212b;      /* Subtle dark border */
+  --input-border: #382935;
+  --accent-color: #cb92be;     /* Soft radiant dusty-orchid accent */
+  --accent-hover: #b87ca9;
+  --accent-text: #120d10;
+  --badge-bg: #261c23;
+  --badge-text: #f6eff4;
+  --danger-color: #e06d7e;     /* Muted rose-garnet */
+  --danger-hover: #d25366;
+  --card-shadow: 0 4px 16px rgba(0, 0, 0, 0.45);
+  --modal-overlay: rgba(8, 5, 7, 0.85);
+  --ring-color: #cb92be;
+  --radius: 8px;                /* Modern subtle rounded edges */
 }
 
 * {

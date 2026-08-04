@@ -112,22 +112,19 @@ export function cartReducer(state, action) {
 }
 ```
 
-### 2. Theme Context (`context/ThemeContext.jsx`)
-Theme state is stored inside `<ThemeProvider>` using `useState('light')` and exposed to child components via `useContext(ThemeContext)`:
+### 2. Theme Context (`context/ThemeContext.jsx` & `App.jsx`)
+`ThemeProvider` manages `theme` state (`light`/`dark`) and passes `toggleTheme()` via Context. In `App.jsx`, `useContext(ThemeContext)` binds `data-theme={theme}` directly to the app container wrapper:
 
 ```js
+// ThemeContext.jsx
 export const ThemeContext = createContext();
 
 export function ThemeProvider({ children }) {
   const [theme, setTheme] = useState("light");
 
   const toggleTheme = () => {
-    setTheme((prev) => (prev === "light" ? "dark" : "light"));
+    setTheme((prevTheme) => (prevTheme === "light" ? "dark" : "light"));
   };
-
-  useEffect(() => {
-    document.documentElement.setAttribute("data-theme", theme);
-  }, [theme]);
 
   return (
     <ThemeContext.Provider value={{ theme, toggleTheme }}>
@@ -135,6 +132,15 @@ export function ThemeProvider({ children }) {
     </ThemeContext.Provider>
   );
 }
+
+// App.jsx
+const { theme } = useContext(ThemeContext);
+
+return (
+  <div className="app-container" data-theme={theme}>
+    ...
+  </div>
+);
 ```
 
 ### 3. Product Filtering Logic (`components/ProductList.jsx`)

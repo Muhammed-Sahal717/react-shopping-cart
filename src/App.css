@@ -3,6 +3,9 @@
   min-height: 100vh;
   display: flex;
   flex-direction: column;
+  background-color: var(--bg-primary);
+  color: var(--text-primary);
+  transition: background-color 0.2s ease, color 0.2s ease;
 }
 
 /* NAVBAR STYLES (Shadcn Inspired) */
@@ -202,7 +205,8 @@
 .product-card {
   background-color: var(--bg-card);
   border: 1px solid var(--border-color);
-  border-radius: 0px; /* Sharp corners */
+  border-radius: 0px;
+  /* Sharp corners */
   overflow: hidden;
   box-shadow: var(--card-shadow);
   display: flex;
@@ -266,6 +270,7 @@
   line-height: 1.4;
   display: -webkit-box;
   -webkit-line-clamp: 2;
+  line-clamp: 2;
   -webkit-box-orient: vertical;
   overflow: hidden;
 }
@@ -288,7 +293,8 @@
   padding: 0.5rem 0.9rem;
   background-color: var(--accent-color);
   color: var(--accent-text);
-  border-radius: 0px; /* Sharp corners */
+  border-radius: 0px;
+  /* Sharp corners */
   font-size: 0.85rem;
   font-weight: 500;
   transition: background-color 0.15s ease;
